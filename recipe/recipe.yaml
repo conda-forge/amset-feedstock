@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: amset
-  version: "0.6.0"
+  version: "0.6.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/amset-${{ version }}.tar.gz
-  sha256: bb80bacedaef682b9e97faefb901f530b21eb8cf27ee3b208e5e5e6540f8f60b
+  sha256: ddde1394575bc0489cbfc1576ba46f8b78e90697e4a0691998a6f8f8bef652b1
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
   python:
